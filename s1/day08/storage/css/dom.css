@@ -1,0 +1,19 @@
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  max-width: 320px;
+  margin: 16px;
+}
+.selected {
+  color: #0e7c66;
+  font-weight: bold;
+}
+.full {
+  color: #999;
+  text-decoration: line-through;
+}
+.card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 6px 0;
+}
