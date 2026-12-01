@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이벤트 연습</title>
+    <link rel="stylesheet" href="css/events.css">
+</head>
+<body>
+    <h1>이벤트 연습</h1>
+  <section id="like">
+    <button id="like-btn">좋아요</button>
+    <span id="like-count">0</span>
+    <button id="reset-btn">처음으로</button>
+  </section>
+  <section id="typing">
+    <input id="name-input" placeholder="이름">
+    <p id="greeting">이름을 입력하세요</p>
+  </section>
+  <section id="choose">
+    <select id="day-select">
+      <option value="">요일 고르기</option>
+      <option value="월">월</option>
+      <option value="화">화</option>
+      <option value="수">수</option>
+    </select>
+    <p id="day-text"></p>
+  </section>
+  <section id="agree">
+    <label><input type="checkbox" id="agree-check">수강 규칙을 읽었습니다</label>
+    <button id="apply-btn" disabled>신청하기</button>
+  </section>
+  <section id="hover">
+    <span id="tip-target">CS101 웹 프로그래밍 기초</span>
+    <p id="tip">과목 이름에 마우스를 올려 보세요</p>
+  </section>
+  <section id="pick">
+    <div id="cards"></div>
+    <button id="add-btn">과목 추가</button>
+    <p id="picked">고른 과목: 없음</p>
+  </section>
+  
+    <script src="js/events.js"></script>
+</body>
+</html>

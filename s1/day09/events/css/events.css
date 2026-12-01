@@ -1,0 +1,32 @@
+body
+{
+  font-family: "Noto Sans KR", sans-serif;
+  max-width: 320px;
+  margin: 16px;
+}
+
+section
+{
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.card
+{
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.selected
+{
+  border-color: #0e7c66;
+  background: #e8f5ee;
+}
+
+.warn
+{
+  color: crimson;
+}
