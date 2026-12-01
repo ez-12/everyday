@@ -7,7 +7,22 @@
     <link rel="stylesheet" href="../events/css/events.css">
 </head>
 <body>
-    
+    <h1>카페 주문</h1>
+  <section id="menu"></section>
+  <section id="order">
+    <button id="minus">-</button>
+    <span id="qty">1</span>
+    <button id="plus">+</button>
+    <select id="size">
+      <option value="0">보통</option>
+      <option value="500">큰 컵 (+500원)</option>
+    </select>
+    <p id="price">합계: 0원</p>
+  </section>
+  <section id="request">
+    <input id="memo" placeholder="요청 사항">
+    <p id="memo-text"></p>
+  </section>
 
     <script src="js/challenge.js"></script>
 </body>
