@@ -76,14 +76,7 @@ sizes.addEventListener
 (
     "change", (e) =>
     {
-        if (e.target.value === "500")
-        {
-            sizeExtra = sizeExtra + 500;
-        }
-        if (e.target.value === "0")
-        {
-            sizeExtra = 0;
-        }
+        sizeExtra = Number(e.target.value);
         updatePrice();
     }
 );
