@@ -81,3 +81,4 @@ sizes.addEventListener
     }
 );
 //
+const memo = document.querySelector("#memo");
