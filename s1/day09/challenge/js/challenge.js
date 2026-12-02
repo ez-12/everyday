@@ -82,3 +82,44 @@ sizes.addEventListener
 );
 //
 const memo = document.querySelector("#memo");
+const memoText = document.querySelector("#memo-text");
+
+memo.addEventListener
+(
+    "input", (e) =>
+    {
+        memoText.textContent = `요청 : ${e.target.value}`;
+    }
+);
+memo.addEventListener
+(
+    "keydown", (e) =>
+    {
+        if (e.key === "Enter")
+        {
+            console.log("요청 저장 : " + e.target.value);
+        }
+    }
+);
+//
+const order = document.querySelector("#order");
+
+const orderbtn = document.createElement("button");
+
+orderbtn.textContent = "주문하기";
+
+order.append(orderbtn);
+
+orderbtn.addEventListener
+(
+    "click", (e) =>
+    {
+        const box = document.querySelector("#menu .selected");
+
+        if (box === null)
+        {
+            console.log("메뉴를 고르세요");
+        }
+        
+    }
+)
