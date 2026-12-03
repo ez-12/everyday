@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>조건 표현과 타이머</title>
+  <link rel="stylesheet" href="css/conditions.css">
+</head>
+<body>
+    <h1>수강신청 연습</h1>
+
+    <p>F12 → Console도 함께 본다</p>
+
+    <section id="hello">
+        <p id="greeting"></p>
+        <input id="name-input" placeholder="이름">
+        <button id="name-btn">이름 저장</button>
+        <ul id="save-log"></ul>
+    </section>
+
+    <section id="lookup">
+        <input id="code-input" placeholder="과목 코드 (예: CS101)">
+        <p id="lookup-msg"></p>
+    </section>
+
+    <section id="course-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>코드</th>
+                    <th>과목명</th>
+                    <th>학점</th>
+                    <th>신청</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="course-body"></tbody>
+        </table>
+
+        <div id="cart-box">
+            <h2>담은 과목</h2>
+            <ul id="cart-list"></ul>
+            <p id="cart-info"></p>
+            <p id="toast"></p>
+        </div>
+    </section>
+
+
+    <script src="js/conditions.js"></script>
+</body>
+</html>

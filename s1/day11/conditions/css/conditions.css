@@ -1,0 +1,65 @@
+body
+{
+  font-family: "Noto Sans KR", sans-serif;
+  max-width: 560px;
+  margin: 16px;
+}
+
+section
+{
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+input
+{
+  width: 160px;
+}
+
+table
+{
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td
+{
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  text-align: left;
+}
+
+th
+{
+  background: #f3f3f3;
+}
+
+#cart-box
+{
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 2px solid #0e7c66;
+  border-radius: 8px;
+}
+
+#cart-box h2
+{
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+#save-log
+{
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #555;
+}
+
+#toast
+{
+  min-height: 22px;
+  margin: 4px 0 0;
+  color: #0e7c66;
+  font-weight: bold;
+}

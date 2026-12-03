@@ -84,11 +84,21 @@ sizes.addEventListener
 const memo = document.querySelector("#memo");
 const memoText = document.querySelector("#memo-text");
 
+
 memo.addEventListener
 (
     "input", (e) =>
     {
-        memoText.textContent = `요청 : ${e.target.value}`;
+        if (e.target.value.length > 10)
+        {
+            memoText.textContent = "10자까지 쓸 수 있습니다.";
+            memoText.classList.add("warn");
+        }
+        else
+        {
+            memoText.textContent = `요청 : ${e.target.value}`;
+            memoText.classList.remove("warn");
+        } 
     }
 );
 memo.addEventListener
@@ -112,14 +122,15 @@ order.append(orderbtn);
 
 orderbtn.addEventListener
 (
-    "click", (e) =>
+    "click", () =>
     {
         const box = document.querySelector("#menu .selected");
+        const total = (selectedPrice + sizeExtra) * qty
 
         if (box === null)
         {
             console.log("메뉴를 고르세요");
         }
-        
+        console.log(box.dataset.name + " " + qty + "잔 " + total + "원")
     }
-)
+);
