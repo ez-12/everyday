@@ -56,7 +56,7 @@ function renderCourses()
             <td>${c.title}</td>
             <td>${c.credit}</td>
             <td>${c.enrolled}/${c.capacity}</td>
-            <td><button data-code="${c.code}">담기</button></td>
+            <td><button data-code="${c.code}">${label}</button></td>
             </tr>`;
         }
     )
