@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>지금 날씨</title>
+  <link rel="stylesheet" href="css/weather.css">
+</head>
+<body>
+  <main>
+    <h1>지금 날씨</h1>
+    <p class="sub">내 PC에 없는 데이터: Open-Meteo 서버에 요청해서 받아 온다</p>
+    <div id="cities">
+      <button data-city="seoul">서울</button>
+      <button data-city="busan">부산</button>
+      <button data-city="jeju">제주</button>
+      <button data-city="jinju">진주</button>
+    </div>
+    <p id="status"></p>
+    <section id="now" class="card"></section>
+    <h2>앞으로 6시간</h2>
+    <ul id="hours"></ul>
+    <p class="source">날씨 데이터: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+  </main>
+  <script src="js/weather.js"></script>
+</body>
+</html>
