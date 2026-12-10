@@ -18,3 +18,8 @@ d16 - dom, textContent와 innerHTML를 배움.
 d17 - addEventListener를 이용한 다양한 이벤트
 d18 - 폼으로 추가하기
 d19 - ?? || && 같은 연산자? 를 배움
+d20 - 조건표현과타이머
+d21 - 타이머마무리와Promise
+d22 - async-await와fetch
+d23 - 공공API주소검색
+d24 - 시간충돌
