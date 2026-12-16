@@ -1,33 +1,40 @@
-import Rules from "./day02/Rules.jsx";
-import Cond from "./day02/Cond.jsx";
-import Lists from "./day02/Lists.jsx";
-{/* */}
-import FruitList from "./day02/FruitList.jsx";
-import CarList from "./day02/CarList.jsx";
-import Stock from "./day02/Stock.jsx";
-import HighScores from "./day02/HighScores.jsx";
-import TodoList from "./day02/TodoList.jsx";
+import CarInfo from "./day03/CarInfo.jsx";
+import CarList from "./day03/CarList.jsx";
+import Badge from "./day03/Badge.jsx";
+import Price from "./day03/Price.jsx";
+import Panel from "./day03/panel.jsx";
+import Profile from "./day03/Profile.jsx";
+import "./day03/destructure.js"
+
+
+export const cars =
+[
+    { id: 1, color: "red", brand: "람보르기니" },
+    { id: 2, color: "gray", brand: "포르쉐" },
+    { id: 3, color: "black", brand: "마쉐라티" },
+];
+
+const user = { name: "홍길동", age: 20 };
+
 
 function App() 
 {
-  console.log("App를 그린다.")
+  console.log("App 그린다");
   return(
     <>
-      <Rules />
+      <Badge text="신규" />
+      <br />
+      <Price value={3000} />
+      <br />
+      <Price value={3000 * 2} />
+      <br />
+        <Profile user={user} />
+      <CarInfo id={1} color="red" brand="람보르기니" />
+      <CarInfo id={2} color="gray" brand="포르쉐" />
       <hr />
-      <Cond />
-      <hr />
-      <Lists />
-      <hr />
-      <FruitList />
-      <hr />
-      <CarList />
-      <hr />
-      <Stock />
-      <hr />
-      <HighScores />
-      <hr />
-      <TodoList />
+      <Panel title="자동차 목록">
+        <CarList cars={cars} />
+      </Panel>
     </>
   );
 }
