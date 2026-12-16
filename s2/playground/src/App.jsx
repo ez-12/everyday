@@ -5,6 +5,10 @@ import Price from "./day03/Price.jsx";
 import Panel from "./day03/panel.jsx";
 import Profile from "./day03/Profile.jsx";
 import "./day03/destructure.js"
+import Name from "./day03/name.jsx";
+import NameList from "./day03/NameList.jsx";
+import Notice from "./day03/Notice.jsx";
+import NoticeMemo from "./day03/NoticeMemo.jsx";
 
 
 export const cars =
@@ -16,6 +20,12 @@ export const cars =
 
 const user = { name: "홍길동", age: 20 };
 
+const  users=
+[
+    { id: 1, name: "김철수", age: 20 },
+    { id: 2, name: "이영희", age: 21 },
+    { id: 3, name: "박민수", age: 22 },
+]
 
 function App() 
 {
@@ -31,10 +41,16 @@ function App()
         <Profile user={user} />
       <CarInfo id={1} color="red" brand="람보르기니" />
       <CarInfo id={2} color="gray" brand="포르쉐" />
-      <hr />
+      <br />
       <Panel title="자동차 목록">
         <CarList cars={cars} />
       </Panel>
+      <hr />
+      <Name users={users} />
+      <NameList users={users} />
+      <Notice title="공지">
+        <NoticeMemo />
+      </Notice>
     </>
   );
 }
