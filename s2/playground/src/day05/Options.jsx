@@ -8,7 +8,7 @@ function Options()
     return (
         <div>
             <label>
-                <input type="checkbox" checked={popcorn} onChange={(e) => setPopcrn(e.target.value)} />
+                <input type="checkbox" checked={popcorn} onChange={(e) => setPopcrn(e.target.checked)} />
                 팝콘 추가
             </label>
             <select value={time} onChange={(e) => setTime(e.target.value)}>
