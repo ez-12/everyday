@@ -1,23 +1,15 @@
-import Counter from "./day04/Counter";
-import NameTag from "./day04/NameTag";
-import Notice from "./day04/Notice";
-import Order from "./day04/Order";
-import Basket from "./day04/BasKet";
-import Snapshot from "./day04/Snapshot";
-import Members from "./day04/Members";
+import NameInput from "./day05/NameInput";
+import Options from "./day05/Options";
+import SignupForm from "./day05/SignupForm";
 
 function App()
 {
+  console.log("App 그린다");
   return (
     <>
-    <Counter />
-    <NameTag />
-    <Notice />
-    <Order />
-    <Basket />
-    <Snapshot />
-    <br />
-    <Members />
+    <NameInput />
+    <Options />
+    <SignupForm />
     </>
   );
 }
