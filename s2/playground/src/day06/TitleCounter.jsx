@@ -5,8 +5,6 @@ function TitleCounter()
     const [count, setCount] = useState(0);
     const [name, setName] = useState("");
 
-    console.log("TitleCounter 그린다");
-
     useEffect
     (
         () =>
