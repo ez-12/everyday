@@ -1,4 +1,5 @@
-import useLocalStorage from "./useLocalStorage";
+import useLocalStorage from "../useLocalStorage";
+
 
 function NameMemo()
 {
