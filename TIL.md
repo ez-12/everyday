@@ -28,4 +28,7 @@ d26 - 리엑트 시작
 d27 - 컴포넌트를 파일로 나눔
 d28 - props와 컴포넌트 나누기
 d29 - s2-day04: 한 파일 완성
-s2-day05: 폼
+d30 - s2-day05: 폼
+d31 - s2-day06: useEffect
+d32 -  useRef와 커스텀 훅
+d33 - s2-day08: 목록 수정과 useReducer
