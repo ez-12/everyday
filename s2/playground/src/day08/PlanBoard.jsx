@@ -1,7 +1,8 @@
 import { useReducer, useState } from "react";
 import plansReducer from "./plansReducer.jsx";
+import { PLANS } from "./plans.js"
 
-function PlanBoard({PLANS})
+function PlanBoard()
 {
     const [plans, dispatch] = useReducer(plansReducer, PLANS);
     const [content, setContent] = useState("");
