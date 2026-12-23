@@ -7,32 +7,20 @@ function Club()
     const [members, setMembers] = useLocalStorage("members", []);
     const [nextId, setNextId] = useLocalStorage("memberId", 1);
     const [messages, setMessages] = useState("");
-    const [keyword, setKeyword] = useState();
+    const [warning, setWarning] = useState(false);
     const [query, setQuery] = useState("");
     const nameRef = useRef(null);
     const callRef = useRef(null);
     const emailRef = useRef(null);
     const birthdayRef = useRef(null);
     const addressRef = useRef(null);
+    const countRef = useRef(0);
+    const lastRef = useRef(0);
 
     const refs = {name: nameRef, call: callRef, email: emailRef, birthday: birthdayRef, address: addressRef};
     const required = [{key: "name"}, {key: "call"}, {key: "email"}, {key: "birthday"}, {key: "address"}]
     const result = members.filter((c) => c.name.includes(query.trim()));
 
-    useEffect
-    (
-        () =>
-        {
-            const id = setTimeout
-            (
-                () =>
-                {
-                    setKeyword(result,)
-                }, 400
-            )
-            return () => clearTimeout(id);
-        }, [query]
-    )
 
     function handleChange(e)
     {
@@ -50,12 +38,27 @@ function Club()
     {
         e.preventDefault();
         const req = required.find((f) => !form[f.key].trim());
-        
+        const now = Date.now();
+        if (now -lastRef.current < 500)
+        {
+            countRef.current += 1;
+        }
+        else
+        {
+            countRef.current = 1;
+        }
+        lastRef.current = now;
+        setWarning(countRef.current >= 5);
+        if (warning)
+        {
+            setMessages("너무 빠르게 눌렀습니다. 천천히 눌러 주세요");
+            return;
+        }
         if (req)
         {
             setMessages("칸을 채우세요");
-            
             refs[req.key].current.focus();
+            return;
         }
 
         setMembers
@@ -67,6 +70,8 @@ function Club()
         );
 
         setNextId((prev) => prev + 1);
+        setForm({name: "", call: "", email: "", birthday: "", address: "", major: "", memo: "", field: "개발",  agree: false});
+        setMessages("");
     }
 
     return(
@@ -97,7 +102,7 @@ function Club()
             {messages && <p>{messages}</p>}
         <input value={query} onChange={(c) => setQuery(c.target.value)} placeholder="이름으로 찾기"/>
         <p>
-            {members.length}명 / 전체 n명
+            {result.length}명 / 전체 {members.length}명
         </p>
         <ul>
             {
