@@ -1,8 +1,6 @@
 import PlanBoard from "./day08/PlanBoard";
 import PlanList from "./day08/PlanList";
-import Shopping from "./day08/shopping";
-
-
+import ShoppingList from "./day08/ShoppingList";
 
 function App()
 {
@@ -12,7 +10,7 @@ function App()
             <PlanList />
             <PlanBoard />
             <hr />
-            <Shopping />
+            <ShoppingList />
         </>
     )
 }

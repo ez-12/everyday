@@ -69,8 +69,6 @@ function Club()
         setNextId((prev) => prev + 1);
     }
 
-
-
     return(
         <div>
         <form onSubmit={handleSubmit}>

@@ -1,4 +1,6 @@
-function PlanFields({editForm, setEditForm})
+import { EMPTY } from "./PlanList";
+
+function PlanFields({setPlans, editForm, setEditForm})
 {
     function handleEditChange(e)
     {

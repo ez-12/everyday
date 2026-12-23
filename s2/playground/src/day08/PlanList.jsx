@@ -2,7 +2,7 @@ import { useState } from "react";
 import PlanFields from "./PlanFields";
 import { PLANS } from "./plans.js"
 
-const EMPTY = { content: "", time: "", place: "" };
+export const EMPTY = { content: "", time: "", place: "" };
 
 function PlanList()
 {
@@ -77,7 +77,7 @@ function PlanList()
                     )
                 }
             </ul>
-            <PlanFields editForm={editForm} setEditForm={setEditForm} />
+            <PlanFields editForm={editForm} setEditForm={setEditForm} setPlans={setPlans}/>
         </div>
     )
 }
