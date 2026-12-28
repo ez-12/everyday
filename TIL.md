@@ -32,3 +32,5 @@ d30 - s2-day05: 폼
 d31 - s2-day06: useEffect
 d32 -  useRef와 커스텀 훅
 d33 - s2-day08: 목록 수정과 useReducer
+d34 - 휴식
+d35 - java-day01: 환경과 자료형

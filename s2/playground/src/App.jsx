@@ -1,4 +1,4 @@
-import Club from "./day07/Club";
+
 
 
 function App()
@@ -6,7 +6,7 @@ function App()
     console.log("App 그린다");
     return (
         <>
-            <Club />
+
         </>
     )
 }
